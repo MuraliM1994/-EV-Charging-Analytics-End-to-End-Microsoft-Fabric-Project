@@ -1,3 +1,4 @@
+
 # ⚡ EV Charging Analytics | End-to-End Microsoft Fabric Project
 
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-Data%20Engineering-blueviolet)
@@ -105,6 +106,8 @@ The project follows the **Medallion Architecture** to organize data into three l
 
 The Power BI solution consists of two major analytical pages.
 
+<img width="1354" height="767" alt="image" src="https://github.com/user-attachments/assets/f6d3e01e-0abf-487d-8ad7-afca7f4be4ab" />
+
 ### 1. EV Charging Overview
 
 Provides a business-level view of charging operations and revenue performance.
@@ -126,6 +129,8 @@ Provides a business-level view of charging operations and revenue performance.
 - Year
 - Operator
 - City
+
+<img width="1356" height="760" alt="image" src="https://github.com/user-attachments/assets/f6c8b972-3d2c-4b7a-9ecf-4258e5af8ead" />
 
 ### 2. Charger Performance Analysis
 
